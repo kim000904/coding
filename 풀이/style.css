@@ -1,0 +1,32 @@
+header {
+    /* 상단바 배경색 */
+    background: linear-gradient(90deg, #F9F2ED 0%, #9CBEDD 100%);
+    /* 양끝여백 */
+    padding: 0px 50px;
+}
+.top-bar {
+    /* 로고,네비,사용자메뉴 정렬 */
+    display: flex; justify-content: space-between; align-items: center;
+}
+.menu01-ul {
+    /* 네비메뉴 정렬 */
+    display: flex; gap: 20px;
+    font-weight: bold
+}
+.user-box-ul {
+    display: flex; gap: 20px;
+}
+.user-item {
+    display: flex; justify-content: space-between; align-items: center;
+    font-weight: bold
+}
+.user-item01 > a {    font-weight: 700;}
+.user-item02 > a {
+    border: 1px solid #333;
+    padding: 9px 18px;
+    /* 선의 모서리 */
+    border-radius: 20px;
+}
+.user-item02:hover>a {
+ background-color: #000; color: #fff;   
+}
